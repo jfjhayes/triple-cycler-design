@@ -1,0 +1,7 @@
+# Third-party Lambert solver (supply your own copy)
+src/core/lambertMR.m
+
+*.asv
+*.mat
+cache/
+results/
